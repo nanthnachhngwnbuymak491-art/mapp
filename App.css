@@ -1,0 +1,117 @@
+/* รีเซ็ตและตั้งค่าฟอนต์ */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(180deg, #f0f7f7 0%, #e6f0f0 100%);
+  min-height: 100vh;
+  color: #2c3e50;
+}
+
+/* คอนเทนเนอร์หลัก */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+/* ส่วนหัวข้อเว็บ */
+.header-section {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.title {
+  color: #0f4c5c;
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  color: #6c7a89;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+/* รายการการ์ด - ปรับความกว้างสูงสุดเพื่อบีบให้ขึ้นแถวใหม่เป็น 2-2 */
+.place-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  max-width: 650px; /* คุมพื้นที่ไม่ให้กางเกินกว่าการ์ด 2 ใบเรียงกัน */
+  margin: 0 auto; /* จัดกลุ่มการ์ดทั้งหมดให้อยู่กึ่งกลางหน้าจอ */
+}
+
+/* ตัวการ์ดท่องเที่ยว */
+.place-card {
+  width: 290px; /* ขยายความกว้างของการ์ดเล็กน้อยเพื่อให้ดูเต็มอิ่มสมดุล */
+  background-color: #ffffff;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(15, 76, 92, 0.06);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.place-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(15, 76, 92, 0.15);
+}
+
+/* รูปภาพและกรอบรูป */
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.place-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.place-card:hover img {
+  transform: scale(1.08);
+}
+
+/* ป้ายประเภทท่องเที่ยว (Badge) */
+.badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background-color: rgba(230, 92, 117, 0.9);
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  backdrop-filter: blur(4px);
+}
+
+/* เนื้อหาด้านในการ์ด */
+.place-content {
+  padding: 24px;
+}
+
+.place-content h2 {
+  color: #0f4c5c;
+  font-size: 22px;
+  margin: 0 0 8px 0;
+}
+
+.province-text {
+  color: #e36414;
+  font-weight: 600;
+  font-size: 13px;
+  margin: 0 0 12px 0;
+}
+
+.description-text {
+  color: #5c6b73;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
